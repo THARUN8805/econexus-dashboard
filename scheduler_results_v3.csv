@@ -1,0 +1,5 @@
+policy,co2_kg,cost_usd,water_l,missed_urgent,missed_flex
+fifo_priority,1432.0,107.36,2328.5,19,0
+carbon_forecast,1419.7,109.25,2375.8,22,97
+econexus_perfect,1428.9,100.7,2302.5,21,16
+econexus_forecast,1429.1,101.14,2318.4,14,26

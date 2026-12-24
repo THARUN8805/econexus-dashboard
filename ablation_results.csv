@@ -1,0 +1,4 @@
+metric,scheduling_only_%,tuning_only_%,both_%
+cost,-5.8,-23.31,-27.76
+co2,-0.17,-23.31,-23.44
+water,-0.55,-23.31,-23.73
